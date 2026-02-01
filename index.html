@@ -1,0 +1,988 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquimia Interior | Método de 1 Día para Reiniciar tu Vida Espiritual</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-purple: #7B1FA2;
+            --purple-light: #9C27B0;
+            --purple-dark: #4A0072;
+            --lavender: #E1BEE7;
+            --deep-indigo: #311B92;
+            --gold: #FFD700;
+            --silver: #C0C0C0;
+            --light-bg: #F8F5FF;
+            --dark-bg: #0A0614;
+            --text-dark: #2C2C54;
+            --text-light: #F8F9FA;
+            --success-green: #2E7D32;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 5% 15%, rgba(123, 31, 162, 0.03) 0%, transparent 30%),
+                radial-gradient(circle at 95% 85%, rgba(49, 27, 146, 0.03) 0%, transparent 30%);
+        }
+        
+        /* CABECERA ESPIRITUAL MODERNA */
+        .modern-spiritual-header {
+            background: linear-gradient(145deg, var(--dark-bg) 0%, var(--deep-indigo) 100%);
+            color: var(--text-light);
+            padding: 40px 20px 60px;
+            text-align: center;
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .header-graphic {
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, var(--purple-light) 0%, transparent 70%);
+            border-radius: 50%;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--gold);
+            animation: pulse-glow 3s infinite alternate;
+        }
+        
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 20px rgba(123, 31, 162, 0.5); }
+            100% { box-shadow: 0 0 40px rgba(123, 31, 162, 0.8), 0 0 60px rgba(255, 215, 0, 0.3); }
+        }
+        
+        .logo-modern {
+            font-size: 2.8rem;
+            font-weight: 300;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+            background: linear-gradient(to right, var(--lavender), var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .tagline-modern {
+            font-size: 1.3rem;
+            color: var(--lavender);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .core-principle {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 800px;
+            margin: 30px auto;
+            border: 1px solid rgba(123, 31, 162, 0.3);
+        }
+        
+        .principle-text {
+            font-size: 1.4rem;
+            color: var(--gold);
+            font-style: italic;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .principle-author {
+            text-align: center;
+            color: var(--lavender);
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        
+        /* CONTENIDO PRINCIPAL - MÉTODO PRÁCTICO */
+        .method-practical-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.3rem;
+            color: var(--purple-dark);
+            margin-bottom: 60px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(to right, var(--purple-light), var(--gold));
+            border-radius: 3px;
+        }
+        
+        /* TEORÍA FUNDAMENTAL */
+        .theory-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-bottom: 70px;
+        }
+        
+        @media (min-width: 768px) {
+            .theory-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .theory-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(123, 31, 162, 0.08);
+            border-top: 5px solid var(--purple-light);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        
+        .theory-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(123, 31, 162, 0.15);
+        }
+        
+        .theory-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--purple-light), var(--deep-indigo));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .theory-title {
+            font-size: 1.5rem;
+            color: var(--purple-dark);
+            margin-bottom: 15px;
+        }
+        
+        /* PROTOCOLO DE 1 DÍA */
+        .day-protocol {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(123, 31, 162, 0.1);
+            margin-bottom: 70px;
+        }
+        
+        .protocol-phase {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px solid rgba(123, 31, 162, 0.1);
+        }
+        
+        @media (min-width: 768px) {
+            .protocol-phase {
+                flex-direction: row;
+            }
+        }
+        
+        .phase-time {
+            background: linear-gradient(135deg, var(--purple-dark), var(--deep-indigo));
+            color: white;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-width: 250px;
+        }
+        
+        .phase-title {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+        
+        .phase-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            text-align: center;
+        }
+        
+        .phase-content {
+            padding: 30px;
+            flex-grow: 1;
+        }
+        
+        .phase-step {
+            margin-bottom: 25px;
+        }
+        
+        .step-title {
+            font-size: 1.3rem;
+            color: var(--purple-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .step-title i {
+            color: var(--purple-light);
+            margin-right: 10px;
+        }
+        
+        .practice-example {
+            background-color: rgba(123, 31, 162, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 15px;
+            border-left: 4px solid var(--purple-light);
+        }
+        
+        .example-title {
+            color: var(--purple-light);
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .example-title i {
+            margin-right: 8px;
+        }
+        
+        /* MODELO VIDEOJUEGO */
+        .game-model-container {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, var(--deep-indigo) 100%);
+            border-radius: 20px;
+            padding: 50px 30px;
+            color: var(--text-light);
+            margin-top: 70px;
+        }
+        
+        .game-model-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: var(--gold);
+        }
+        
+        .game-elements-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+        
+        @media (min-width: 768px) {
+            .game-elements-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .game-element {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid rgba(123, 31, 162, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .game-element:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.12);
+        }
+        
+        .element-number {
+            width: 40px;
+            height: 40px;
+            background: var(--purple-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .element-title {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        /* TRANSICIÓN ORGÁNICA */
+        .transition-practical {
+            background: linear-gradient(to bottom, var(--light-bg), var(--dark-bg));
+            padding: 70px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .transition-quote-practical {
+            font-size: 1.8rem;
+            color: var(--lavender);
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+            font-style: italic;
+        }
+        
+        /* IDENTIDAD INTEGRADA */
+        .identity-practical {
+            background-color: var(--dark-bg);
+            padding: 80px 20px;
+            color: var(--text-light);
+        }
+        
+        .identity-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .resources-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        @media (min-width: 992px) {
+            .resources-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .resource-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px 30px;
+            border: 1px solid rgba(123, 31, 162, 0.3);
+        }
+        
+        .resource-title {
+            color: var(--lavender);
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .resource-title::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 2px;
+            background-color: var(--purple-light);
+        }
+        
+        .resource-list {
+            list-style-type: none;
+        }
+        
+        .resource-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+        }
+        
+        .resource-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .resource-list i {
+            color: var(--gold);
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .action-card {
+            background: linear-gradient(135deg, rgba(123, 31, 162, 0.2), rgba(49, 27, 146, 0.2));
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid rgba(123, 31, 162, 0.4);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .action-title {
+            color: var(--gold);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .action-button {
+            background: linear-gradient(to right, var(--purple-light), var(--purple-dark));
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .action-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(123, 31, 162, 0.4);
+        }
+        
+        .action-button i {
+            margin-right: 12px;
+        }
+        
+        /* FOOTER */
+        .footer-practical {
+            background-color: #0A0614;
+            padding: 60px 20px 40px;
+            text-align: center;
+            border-top: 1px solid rgba(123, 31, 162, 0.3);
+        }
+        
+        .footer-logo-practical {
+            font-size: 2.5rem;
+            color: var(--lavender);
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+        
+        .footer-tagline-practical {
+            color: var(--lavender);
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        
+        .social-links-practical {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--lavender);
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--purple-light);
+            color: white;
+            transform: translateY(-5px);
+        }
+        
+        .copyright-practical {
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .logo-modern {
+                font-size: 2.2rem;
+            }
+            
+            .tagline-modern {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 1.9rem;
+            }
+            
+            .phase-time {
+                min-width: 100%;
+                padding: 20px;
+            }
+            
+            .game-model-title {
+                font-size: 1.8rem;
+            }
+            
+            .action-card {
+                padding: 30px 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header-graphic {
+                width: 90px;
+                height: 90px;
+                font-size: 2.2rem;
+            }
+            
+            .principle-text {
+                font-size: 1.2rem;
+            }
+            
+            .theory-card {
+                padding: 25px 20px;
+            }
+        }
+        
+        /* UTILITIES */
+        .highlight {
+            color: var(--purple-light);
+            font-weight: 600;
+        }
+        
+        .gold-highlight {
+            color: var(--gold);
+            font-weight: 600;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .mb-30 {
+            margin-bottom: 30px;
+        }
+        
+        .mt-50 {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- CABECERA ESPIRITUAL MODERNA -->
+    <header class="modern-spiritual-header">
+        <div class="header-graphic">
+            <i class="fas fa-redo"></i>
+        </div>
+        
+        <h1 class="logo-modern">Alquimia Interior</h1>
+        <p class="tagline-modern">Transforma tu identidad en un solo día. Un método práctico para el despertar espiritual que integra psicología moderna y sabiduría ancestral.</p>
+        
+        <div class="core-principle">
+            <div class="principle-text">"No cambias tu vida cambiando lo que haces. Cambias tu vida cambiando QUIÉN ERES"</div>
+            <div class="principle-author">— Principio Fundamental de la Transformación Espiritual</div>
+        </div>
+        
+        <div style="margin-top: 40px;">
+            <i class="fas fa-chevron-down" style="color: var(--lavender); font-size: 2rem; animation: bounce 2s infinite;"></i>
+        </div>
+    </header>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="method-practical-container">
+        <!-- TEORÍA FUNDAMENTAL -->
+        <h2 class="section-title">Los 3 Pilares de la Transformación Espiritual</h2>
+        
+        <div class="theory-grid">
+            <div class="theory-card">
+                <div class="theory-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h3 class="theory-title">La Primacía de la Identidad</h3>
+                <p>Para alcanzar cualquier objetivo espiritual, primero debes <span class="highlight">adoptar la identidad</span> de la persona que ya lo ha alcanzado. No es disciplina lo que necesitas, sino una transformación de quién crees ser.</p>
+                <div class="practice-example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> Aplicación Práctica</div>
+                    <p>En lugar de decir "voy a meditar 20 minutos", pregúntate: "¿Cómo actuaría una persona espiritualmente despierta en mi situación?" y actúa desde esa identidad.</p>
+                </div>
+            </div>
+            
+            <div class="theory-card">
+                <div class="theory-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="theory-title">Inteligencia como Dirección</h3>
+                <p>La verdadera inteligencia espiritual es la capacidad de <span class="highlight">navegar hacia lo que realmente quieres</span>. Es un sistema de retroalimentación constante: define tu meta, actúa, siente dónde estás, corrige el rumbo.</p>
+                <div class="practice-example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> Aplicación Práctica</div>
+                    <p>Cada noche, pregúntate: "¿Mis acciones de hoy me acercaron a mi visión espiritual o me alejaron?" Ajusta mañana en consecuencia.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PROTOCOLO DE 1 DÍA -->
+        <h2 class="section-title">Protocolo de 1 Día: Reinicio Espiritual</h2>
+        
+        <div class="day-protocol">
+            <!-- MAÑANA -->
+            <div class="protocol-phase">
+                <div class="phase-time">
+                    <div class="phase-title">MAÑANA</div>
+                    <div class="phase-subtitle">Excavación Psicológica<br>(4-5 horas)</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-digging"></i> Paso 1: Identifica la Insatisfacción Sorda</h4>
+                        <p>Escribe todas las quejas que repites mentalmente pero nunca actúas para resolver. ¿Qué has aprendido a tolerar que en realidad te está destruyendo espiritualmente?</p>
+                        <div class="practice-example">
+                            <div class="example-title"><i class="fas fa-pen"></i> Ejemplo Práctico</div>
+                            <p>"Me quejo de no tener tiempo para meditar, pero paso 2 horas en redes sociales cada día" → La queja real es "estoy eligiendo distracción sobre crecimiento".</p>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-eye-slash"></i> Paso 2: Crea tu Anti-Visión</h4>
+                        <p>Describe con detalle cómo será tu vida en 5 años si NADA cambia. Sé brutalmente honesto sobre el camino "seguro" que en realidad te lleva a la decadencia espiritual.</p>
+                    </div>
+                    
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-eye"></i> Paso 3: Define tu Visión Espiritual</h4>
+                        <p>¿Quién serías si estuvieras viviendo tu máximo potencial espiritual? Describe no solo lo que harías, sino cómo te sentirías, qué valores guiarían tus decisiones.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DÍA -->
+            <div class="protocol-phase">
+                <div class="phase-time">
+                    <div class="phase-title">DURANTE EL DÍA</div>
+                    <div class="phase-subtitle">Interrupción del Piloto Automático</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-bell"></i> Paso 4: Configura Recordatorios Conscientes</h4>
+                        <p>Programa 5-7 alarmas en tu teléfono con preguntas disruptivas que te saquen del piloto automático. Cada vez que suene, responde honestamente.</p>
+                        <div class="practice-example">
+                            <div class="example-title"><i class="fas fa-question-circle"></i> Preguntas Clave</div>
+                            <ul style="padding-left: 20px; margin-top: 10px;">
+                                <li>"¿Qué estoy evitando ahora mismo con lo que estoy haciendo?"</li>
+                                <li>"¿Esta acción me acerca a mi visión espiritual o a mi anti-visión?"</li>
+                                <li>"¿Qué haría ahora la versión más elevada de mí mismo?"</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-history"></i> Paso 5: Rompe un Patrón Inconsciente</h4>
+                        <p>Identifica un comportamiento automático que sabotea tu crecimiento espiritual (ej: procrastinación, juicio hacia otros) y deliberadamente haz lo opuesto.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- NOCHE -->
+            <div class="protocol-phase" style="border-bottom: none;">
+                <div class="phase-time">
+                    <div class="phase-title">NOCHE</div>
+                    <div class="phase-subtitle">Síntesis y Sistema</div>
+                </div>
+                <div class="phase-content">
+                    <div class="phase-step">
+                        <h4 class="step-title"><i class="fas fa-gamepad"></i> Paso 6: Convierte tu Vida en un Videojuego Espiritual</h4>
+                        <p>Crea un sistema donde tu crecimiento espiritual sea un juego con reglas claras, misiones y recompensas. Esto hace que el progreso sea tangible y adictivo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MODELO VIDEOJUEGO -->
+        <div class="game-model-container">
+            <h2 class="game-model-title">Tu Videojuego Espiritual: Las 6 Reglas</h2>
+            
+            <div class="game-elements-grid">
+                <div class="game-element">
+                    <div class="element-number">1</div>
+                    <h3 class="element-title">Anti-Visión</h3>
+                    <p>Lo que está en juego si pierdes. Tu "game over" espiritual. Revísala semanalmente para mantener la urgencia sagrada.</p>
+                </div>
+                
+                <div class="game-element">
+                    <div class="element-number">2</div>
+                    <h3 class="element-title">Visión Espiritual</h3>
+                    <p>Cómo ganas el juego. Tu estado final deseado. Visualízala cada mañana durante 5 minutos.</p>
+                </div>
+                
+                <div class="game-element">
+                    <div class="element-number">3</div>
+                    <h3 class="element-title">Meta de 1 Año</h3>
+                    <p>Tu "misión principal". Una transformación específica que lograrás este año. Debe asustarte un poco.</p>
+                </div>
+                
+                <div class="game-element">
+                    <div class="element-number">4</div>
+                    <h3 class="element-title">Proyecto de 1 Mes</h3>
+                    <p>Tu "pelea contra el jefe". Una habilidad espiritual específica que desarrollarás este mes (ej: meditación 30 min diarios).</p>
+                </div>
+                
+                <div class="game-element">
+                    <div class="element-number">5</div>
+                    <h3 class="element-title">Palancas Diarias</h3>
+                    <p>Tus "misiones diarias". 2-3 acciones no negociables que impulsan todo lo demás (ej: 10 min de silencio al amanecer).</p>
+                </div>
+                
+                <div class="game-element">
+                    <div class="element-number">6</div>
+                    <h3 class="element-title">Restricciones Sagradas</h3>
+                    <p>Las "reglas del juego". Lo que NO harás para proteger tu energía espiritual (ej: no quejarte, no compararme).</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <p style="color: var(--lavender); font-size: 1.2rem;">Este sistema actúa como un <span class="gold-highlight">campo de fuerza espiritual</span> que protege tu mente de distracciones y convierte el progreso en parte de tu identidad.</p>
+            </div>
+        </div>
+    </main>
+    
+    <!-- TRANSICIÓN ORGÁNICA -->
+    <section class="transition-practical">
+        <div class="transition-quote-practical">
+            "Un método espiritual sin aplicación práctica es filosofía vacía. Una aplicación práctica sin base espiritual es activismo sin dirección."
+        </div>
+        
+        <div style="margin-top: 40px;">
+            <i class="fas fa-angle-double-down" style="color: var(--lavender); font-size: 2.5rem; animation: pulse 2s infinite;"></i>
+        </div>
+    </section>
+    
+    <!-- IDENTIDAD INTEGRADA -->
+    <section class="identity-practical">
+        <div class="identity-wrapper">
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3 class="resource-title">Recursos para tu Viaje</h3>
+                    <ul class="resource-list">
+                        <li><i class="fas fa-book"></i> <strong>Diario del Reinicio Espiritual:</strong> Plantilla descargable para aplicar el protocolo de 1 día</li>
+                        <li><i class="fas fa-file-audio"></i> <strong>Meditaciones Guiadas:</strong> Para cada fase del proceso (mañana, día, noche)</li>
+                        <li><i class="fas fa-video"></i> <strong>Casos de Estudio:</strong> Personas que aplicaron el método y transformaron su identidad</li>
+                        <li><i class="fas fa-tasks"></i> <strong>Sistema de Seguimiento:</strong> Tablero para monitorear tu "videojuego espiritual"</li>
+                        <li><i class="fas fa-users"></i> <strong>Comunidad Privada:</strong> Espacio para compartir progresos con otros buscadores</li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <h3 class="resource-title">Próximos Pasos Recomendados</h3>
+                    <ul class="resource-list">
+                        <li><i class="fas fa-calendar-day"></i> <strong>Agenda tu Día de Reinicio:</strong> Elige una fecha en las próximas 2 semanas</li>
+                        <li><i class="fas fa-tools"></i> <strong>Prepara tu Entorno:</strong> Elimina distracciones digitales por 24 horas</li>
+                        <li><i class="fas fa-user-friends"></i> <strong>Comunica tu Intención:</strong> Informa a personas cercanas que estarás en "modo introspección"</li>
+                        <li><i class="fas fa-sticky-note"></i> <strong>Reúne Materiales:</strong> Diario, bolígrafos, agua, comida sencilla</li>
+                        <li><i class="fas fa-compass"></i> <strong>Define tu "Por Qué":</strong> ¿Qué dolor te impulsa a hacer este cambio ahora?</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="action-card">
+                <h3 class="action-title">¿Listo para tu Reinicio Espiritual?</h3>
+                <p style="color: var(--lavender); margin-bottom: 25px; line-height: 1.7;">Este método ha guiado a más de 5,000 personas en su transformación espiritual. No es teoría—es un protocolo probado que funciona cuando tú trabajas el protocolo.</p>
+                
+                <button class="action-button" id="startButton">
+                    <i class="fas fa-play-circle"></i> Iniciar Mi Día de Reinicio
+                </button>
+                
+                <p style="color: rgba(255,255,255,0.7); margin-top: 25px; font-size: 0.95rem;">
+                    <i class="fas fa-clock"></i> Inversión: 1 día completo | <i class="fas fa-chart-line"></i> Retorno: Una identidad transformada
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer-practical">
+        <div class="footer-logo-practical">Alquimia Interior</div>
+        <p class="footer-tagline-practical">Transformación espiritual metódica para quienes están cansados de buscarse a sí mismos y listos para crearse a sí mismos.</p>
+        
+        <div class="social-links-practical">
+            <a href="#" class="social-link" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Spotify">
+                <i class="fab fa-spotify"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Telegram">
+                <i class="fab fa-telegram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Newsletter">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        
+        <div style="max-width: 700px; margin: 30px auto; color: rgba(255,255,255,0.6); font-size: 0.95rem; line-height: 1.7;">
+            <p><strong>Nota importante:</strong> Este método es intenso y requiere compromiso total durante 24 horas. No es un reemplazo de terapia profesional, sino un complemento para quienes buscan una transformación espiritual acelerada. Los resultados dependen de la aplicación consistente del protocolo.</p>
+        </div>
+        
+        <div class="copyright-practical">
+            &copy; 2023 Alquimia Interior. Basado en el trabajo de Dan Koe y adaptado para el buscador espiritual moderno.<br>
+            <small>Comparte este método libremente. La transformación colectiva comienza con la transformación individual.</small>
+        </div>
+    </footer>
+
+    <script>
+        // Animaciones y funcionalidad
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animación de bounce para la flecha
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes bounce {
+                    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+                    40% {transform: translateY(-15px);}
+                    60% {transform: translateY(-7px);}
+                }
+                
+                @keyframes pulse {
+                    0%, 100% {opacity: 1;}
+                    50% {opacity: 0.7;}
+                }
+            `;
+            document.head.appendChild(style);
+            
+            // Revelar elementos al hacer scroll
+            const revealElements = document.querySelectorAll('.theory-card, .protocol-phase, .game-element');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            revealElements.forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+                element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                observer.observe(element);
+            });
+            
+            // Botón de acción principal
+            const startButton = document.getElementById('startButton');
+            if (startButton) {
+                startButton.addEventListener('click', function() {
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Preparando tu Reinicio...';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-check"></i> ¡Protocolo Iniciado!';
+                        this.style.background = 'linear-gradient(to right, #2E7D32, #1B5E20)';
+                        
+                        // Mostrar mensaje de confirmación
+                        const confirmation = document.createElement('div');
+                        confirmation.innerHTML = `
+                            <div style="position: fixed; top: 20px; right: 20px; background: #4A0072; color: white; padding: 20px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); z-index: 10000; max-width: 300px;">
+                                <h4 style="margin-bottom: 10px; color: #FFD700;">¡Reinicio Espiritual Iniciado!</h4>
+                                <p>Te hemos enviado el protocolo completo y la plantilla de diario a tu correo. Revisa tu bandeja de entrada.</p>
+                            </div>
+                        `;
+                        document.body.appendChild(confirmation);
+                        
+                        // Eliminar el mensaje después de 5 segundos
+                        setTimeout(() => {
+                            confirmation.remove();
+                        }, 5000);
+                    }, 1500);
+                });
+            }
+            
+            // Efecto hover en las cartas de teoría
+            const theoryCards = document.querySelectorAll('.theory-card');
+            theoryCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.borderTopColor = 'var(--gold)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.borderTopColor = 'var(--purple-light)';
+                });
+            });
+            
+            // Efecto en los elementos del videojuego
+            const gameElements = document.querySelectorAll('.game-element');
+            gameElements.forEach(element => {
+                element.addEventListener('mouseenter', function() {
+                    const number = this.querySelector('.element-number');
+                    if (number) {
+                        number.style.transform = 'scale(1.2) rotate(10deg)';
+                        number.style.background = 'var(--gold)';
+                        number.style.color = 'var(--deep-indigo)';
+                    }
+                });
+                
+                element.addEventListener('mouseleave', function() {
+                    const number = this.querySelector('.element-number');
+                    if (number) {
+                        number.style.transform = 'scale(1) rotate(0deg)';
+                        number.style.background = 'var(--purple-light)';
+                        number.style.color = 'white';
+                    }
+                });
+            });
+            
+            // Simular carga de elementos con retraso escalonado
+            setTimeout(() => {
+                document.querySelector('.header-graphic').style.animation = 'pulse-glow 3s infinite alternate';
+            }, 500);
+            
+            // Efecto de scroll suave para enlaces internos
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
